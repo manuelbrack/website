@@ -1,6 +1,6 @@
 # manuel-brack.me
 
-Personal site. Two hand-written files, `index.html` and `style.css`, with no build step.
+Personal site. One hand-written `index.html` with its styles inline, so page and styles can never be cached out of step. No build step.
 
 Pushing to `main` deploys to GitHub Pages through `.github/workflows/publish.yaml`.
 
