@@ -37,6 +37,11 @@ h2 { margin:0 0 1.25rem; padding-bottom:.5rem; border-bottom:1px solid var(--rul
 h3 { margin:0; font-size:inherit; font-weight:600; }
 .entries p { margin:.15rem 0 0; }
 .where { color:var(--muted); }
+/* Several roles at one employer */
+.roles { margin:.75rem 0 0; padding:0 0 0 1.1rem; list-style:none; border-left:1px solid var(--rule); }
+.entries .roles li { display:block; margin-bottom:1rem; }
+.entries .roles li:last-child { margin-bottom:0; }
+h4 { margin:0; font-size:inherit; font-weight:600; }
 @media (max-width:60rem) { body { padding:2.5rem 1.5rem 4rem; } main { display:block; max-width:42rem; }
   header { position:static; margin-bottom:2.5rem; } .portrait { width:7rem; height:7rem; } .contact { display:flex; flex-wrap:wrap; gap:.2rem 1.1rem; } }
 @media (max-width:34rem) { .entries li { grid-template-columns:1fr; } }
